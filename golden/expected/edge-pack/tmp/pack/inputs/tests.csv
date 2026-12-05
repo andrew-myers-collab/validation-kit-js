@@ -1,0 +1,9 @@
+test_id,req_ids,stage,method,param_id,samples_planned,steps
+TC-A1,REQ-A1,OQ,scripted,P-A1,3,Set 150|Hold|Record
+TC-A2,REQ-A2,PQ,scripted,P-A2,93,Run lot|Peel test each
+TC-A3,REQ-A10;REQ-A9,IQ,scripted,P-A3,1,Read flow
+TC-A4,REQ-A9,OQ,unscripted,,1,Look at label
+TC-A5,;,OQ,scripted,,1,Orphan test
+TC-A6,REQ-B1;REQ-C1,PQ,scripted,P-A5,5,Check|Record
+TC-A7,REQ-C1,PQ,manual,P-A6,2,Weird method
+TC-A8,REQ-A1,OQ,scripted,P-A1,3,"Step one, with a comma|Step two"

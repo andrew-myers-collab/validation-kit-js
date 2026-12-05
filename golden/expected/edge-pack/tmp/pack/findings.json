@@ -1,0 +1,98 @@
+[
+  {
+    "id": "VK002",
+    "message": "test names unknown req_id: (none)",
+    "severity": "ERROR",
+    "subject": "TC-A5"
+  },
+  {
+    "id": "VK003",
+    "message": "latest run R1 failed",
+    "severity": "ERROR",
+    "subject": "TC-A3"
+  },
+  {
+    "id": "VK004",
+    "message": "test has no result row",
+    "severity": "WARN",
+    "subject": "TC-A5"
+  },
+  {
+    "id": "VK004",
+    "message": "test has no result row",
+    "severity": "WARN",
+    "subject": "TC-A8"
+  },
+  {
+    "id": "VK006",
+    "message": "limit lower 10 > upper 5",
+    "severity": "ERROR",
+    "subject": "P-A5"
+  },
+  {
+    "id": "VK007",
+    "message": "run R10 measured 152.5 is outside 148 to 152 degC but outcome is pass",
+    "severity": "ERROR",
+    "subject": "TC-A1"
+  },
+  {
+    "id": "VK007",
+    "message": "run R1 measured 4 is outside 10 to 5 mm but outcome is pass",
+    "severity": "ERROR",
+    "subject": "TC-A6"
+  },
+  {
+    "id": "VK008",
+    "message": "90 samples tested with 1 failures; REQ-A2 (medium risk) needs 93",
+    "severity": "ERROR",
+    "subject": "TC-A2"
+  },
+  {
+    "id": "VK008",
+    "message": "5 samples tested with 0 failures; REQ-C1 (high risk) needs 299",
+    "severity": "ERROR",
+    "subject": "TC-A6"
+  },
+  {
+    "id": "VK008",
+    "message": "2 samples tested with 0 failures; REQ-C1 (high risk) needs 299",
+    "severity": "ERROR",
+    "subject": "TC-A7"
+  },
+  {
+    "id": "VK009",
+    "message": "duplicate ID in requirements file",
+    "severity": "ERROR",
+    "subject": "REQ-A2"
+  },
+  {
+    "id": "VK009",
+    "message": "duplicate ID in results file",
+    "severity": "ERROR",
+    "subject": "TC-A6/R1"
+  },
+  {
+    "id": "VK010",
+    "message": "unknown value: risk='severe'",
+    "severity": "ERROR",
+    "subject": "REQ-B1"
+  },
+  {
+    "id": "VK010",
+    "message": "unknown value: method='manual'",
+    "severity": "ERROR",
+    "subject": "TC-A7"
+  },
+  {
+    "id": "VK010",
+    "message": "unknown value: outcome='ok'",
+    "severity": "ERROR",
+    "subject": "TC-A7/R1"
+  },
+  {
+    "id": "VK011",
+    "message": "test stage IQ differs from REQ-A9 stage OQ",
+    "severity": "WARN",
+    "subject": "TC-A3"
+  }
+]

@@ -1,0 +1,27 @@
+req_id   risk    stage  test_id  method      param_id  limit                            runs  samples_tested  failures  last_outcome  status
+REQ-A1   high    OQ     TC-A1    scripted    P-A1      148 to 152 degC                  2     6               0         pass          PASS
+REQ-A1   high    OQ     TC-A8    scripted    P-A1      148 to 152 degC                  0     0               0                       NOT RUN
+REQ-A10  low     IQ     TC-A3    scripted    P-A3      <= 5.5 L/min                     1     1               0         fail          FAIL
+REQ-A2   medium  PQ     TC-A2    scripted    P-A2      Pass per DEMO-WI-9, section "4"  2     90              1         pass          PASS
+REQ-A9   low     OQ     TC-A3    scripted    P-A3      <= 5.5 L/min                     1     1               0         fail          FAIL
+REQ-A9   low     OQ     TC-A4    unscripted            see requirement text             1     1               0         pass          PASS
+REQ-B1   severe  PQ     TC-A6    scripted    P-A5      10 to 5 mm                       1     5               0         pass          PASS
+REQ-C1   high    PQ     TC-A6    scripted    P-A5      10 to 5 mm                       1     5               0         pass          PASS
+REQ-C1   high    PQ     TC-A7    manual      P-A6      1e-05 to 1e+17 mm                1     2               0         ok            FAIL
+
+VK002 ERROR TC-A5  test names unknown req_id: (none)
+VK003 ERROR TC-A3  latest run R1 failed
+VK004 WARN TC-A5  test has no result row
+VK004 WARN TC-A8  test has no result row
+VK006 ERROR P-A5  limit lower 10 > upper 5
+VK007 ERROR TC-A1  run R10 measured 152.5 is outside 148 to 152 degC but outcome is pass
+VK007 ERROR TC-A6  run R1 measured 4 is outside 10 to 5 mm but outcome is pass
+VK008 ERROR TC-A2  90 samples tested with 1 failures; REQ-A2 (medium risk) needs 93
+VK008 ERROR TC-A6  5 samples tested with 0 failures; REQ-C1 (high risk) needs 299
+VK008 ERROR TC-A7  2 samples tested with 0 failures; REQ-C1 (high risk) needs 299
+VK009 ERROR REQ-A2  duplicate ID in requirements file
+VK009 ERROR TC-A6/R1  duplicate ID in results file
+VK010 ERROR REQ-B1  unknown value: risk='severe'
+VK010 ERROR TC-A7  unknown value: method='manual'
+VK010 ERROR TC-A7/R1  unknown value: outcome='ok'
+VK011 WARN TC-A3  test stage IQ differs from REQ-A9 stage OQ

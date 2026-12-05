@@ -1,0 +1,102 @@
+[
+  {
+    "approach": "scripted",
+    "csa_impact": "high",
+    "gap": "OK",
+    "record_level": "steps, expected result, actual result, pass or fail, tester, date",
+    "req_id": "REQ-001",
+    "risk": "high",
+    "scripted_tests": "TC-001;TC-003",
+    "tests": "TC-001;TC-003"
+  },
+  {
+    "approach": "limited-scripted",
+    "csa_impact": "not-high",
+    "gap": "JUSTIFY",
+    "record_level": "objective evidence and a pass or fail statement",
+    "req_id": "REQ-002",
+    "risk": "high",
+    "scripted_tests": "",
+    "tests": "TC-002"
+  },
+  {
+    "approach": "limited-scripted",
+    "csa_impact": "not-high",
+    "gap": "OK",
+    "record_level": "objective evidence and a pass or fail statement",
+    "req_id": "REQ-003",
+    "risk": "medium",
+    "scripted_tests": "TC-004",
+    "tests": "TC-004"
+  },
+  {
+    "approach": "limited-scripted",
+    "csa_impact": "not-high",
+    "gap": "OK",
+    "record_level": "objective evidence and a pass or fail statement",
+    "req_id": "REQ-004",
+    "risk": "medium",
+    "scripted_tests": "TC-005",
+    "tests": "TC-005"
+  },
+  {
+    "approach": "vendor-record",
+    "csa_impact": "not-high",
+    "gap": "OK",
+    "record_level": "assessment of the vendor record, reference, conclusion",
+    "req_id": "REQ-005",
+    "risk": "low",
+    "scripted_tests": "TC-006",
+    "tests": "TC-006"
+  },
+  {
+    "approach": "unscripted",
+    "csa_impact": "not-high",
+    "gap": "OK",
+    "record_level": "what was tested, issues found, conclusion, tester, date",
+    "req_id": "REQ-006",
+    "risk": "low",
+    "scripted_tests": "TC-007",
+    "tests": "TC-007"
+  },
+  {
+    "approach": "scripted",
+    "csa_impact": "high",
+    "gap": "OK",
+    "record_level": "steps, expected result, actual result, pass or fail, tester, date",
+    "req_id": "REQ-007",
+    "risk": "high",
+    "scripted_tests": "TC-008;TC-010",
+    "tests": "TC-008;TC-010"
+  },
+  {
+    "approach": "scripted",
+    "csa_impact": "high",
+    "gap": "OK",
+    "record_level": "steps, expected result, actual result, pass or fail, tester, date",
+    "req_id": "REQ-008",
+    "risk": "medium",
+    "scripted_tests": "TC-009",
+    "tests": "TC-009"
+  },
+  {
+    "approach": "limited-scripted",
+    "csa_impact": "not-high",
+    "gap": "NO_TEST",
+    "record_level": "objective evidence and a pass or fail statement",
+    "req_id": "REQ-009",
+    "risk": "medium",
+    "scripted_tests": "",
+    "tests": ""
+  },
+  {
+    "approach": "unscripted",
+    "csa_impact": "not-high",
+    "gap": "OK",
+    "record_level": "what was tested, issues found, conclusion, tester, date",
+    "req_id": "REQ-010",
+    "risk": "low",
+    "scripted_tests": "TC-007;TC-012",
+    "tests": "TC-007;TC-012"
+  }
+]

@@ -1,0 +1,7 @@
+param_id,req_id,name,unit,lower,upper,nominal,limit_text
+P-A1,REQ-A1,Temperature,degC,148,152,150,ignored when bounds exist
+P-A2,REQ-A2,Peel strength,N,,,,"Pass per DEMO-WI-9, section ""4"""
+P-A3,REQ-A10,Flow,L/min,,5.5,,
+P-A4,REQ-A9,Legibility,,,,,Read label at 30 cm
+P-A5,REQ-C1,Inverted,mm,10,5,7.5,
+P-A6,REQ-C1,Tiny and huge,mm,0.00001,100000000000000000,,

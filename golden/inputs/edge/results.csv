@@ -1,0 +1,10 @@
+test_id,run_id,measured,samples_tested,failures,outcome,executed_by,executed_on
+TC-A1,R9,151,3,0,pass,Tester A,2026-03-01
+TC-A1,R10,152.5,3,0,pass,Tester A,2026-03-01
+TC-A2,R1,13,50,1,fail,Tester B,2026-03-02
+TC-A2,R2,14,40,0,pass,Tester B,2026-03-03
+TC-A3,R1,6,1,0,fail,Tester C,2026-03-02
+TC-A4,R1,,1,0,pass,Tester C,2026-03-02
+TC-A6,R1,4,5,0,pass,Tester A,2026-03-04
+TC-A6,R1,99,5,0,fail,Tester A,2026-03-05
+TC-A7,R1,50,2,0,ok,Tester A,2026-03-05

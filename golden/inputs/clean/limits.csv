@@ -1,0 +1,3 @@
+param_id,req_id,name,unit,lower,upper,nominal
+P-01,REQ-001,Temperature,degC,148,152,150
+P-02,REQ-002,Peel strength,N,12,,

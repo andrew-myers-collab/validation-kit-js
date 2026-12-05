@@ -1,0 +1,12 @@
+param_id  n   mean  sigma_within  cpk
+P-A1      29  150   0.5           1.2
+P-A2      40  14    0.4           1.7
+P-ZZ      50  1     0.1           2
+
+VK012 ERROR P-ZZ  capability file names a param_id that is not in limits.csv
+VK013 WARN P-A1  cpk 1.2 is below the minimum 1.33
+VK014 WARN P-A1  control limits lie outside the spec limits
+VK015 WARN P-A1  n = 29 is below 30
+VK016 ERROR P-A1  usl 153 in the capability file differs from limits.csv upper 152
+VK017 WARN P-A1  control chart rules fired: rule 1, rule 4
+VK018 WARN P-A1  reported cpk 1.2 differs from calculated 1.333

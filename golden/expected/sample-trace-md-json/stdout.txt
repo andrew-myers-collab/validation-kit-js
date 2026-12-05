@@ -1,0 +1,50 @@
+[
+  {
+    "id": "VK001",
+    "message": "requirement has no test",
+    "severity": "ERROR",
+    "subject": "REQ-009"
+  },
+  {
+    "id": "VK002",
+    "message": "test names unknown req_id: REQ-099",
+    "severity": "ERROR",
+    "subject": "TC-011"
+  },
+  {
+    "id": "VK003",
+    "message": "latest run R2 failed",
+    "severity": "ERROR",
+    "subject": "TC-004"
+  },
+  {
+    "id": "VK004",
+    "message": "test has no result row",
+    "severity": "WARN",
+    "subject": "TC-012"
+  },
+  {
+    "id": "VK005",
+    "message": "high risk requirement has only unscripted tests",
+    "severity": "WARN",
+    "subject": "REQ-002"
+  },
+  {
+    "id": "VK007",
+    "message": "run R1 measured 153.1 is outside 148 to 152 degC but outcome is pass",
+    "severity": "ERROR",
+    "subject": "TC-003"
+  },
+  {
+    "id": "VK008",
+    "message": "30 samples tested with 0 failures; REQ-007 (high risk) needs 299",
+    "severity": "ERROR",
+    "subject": "TC-010"
+  },
+  {
+    "id": "VK011",
+    "message": "test stage OQ differs from REQ-005 stage IQ",
+    "severity": "WARN",
+    "subject": "TC-006"
+  }
+]

@@ -1,0 +1,2 @@
+param_id,req_id,name,unit,lower,upper,nominal
+P-01,REQ-001,Temperature,degC,abc,152,150

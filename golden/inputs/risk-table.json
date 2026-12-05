@@ -1,0 +1,3 @@
+{"high": {"confidence": 0.90, "reliability": 0.95},
+ "medium": {"confidence": 0.90, "reliability": 0.90},
+ "low": {"confidence": 0.50, "reliability": 0.50}}

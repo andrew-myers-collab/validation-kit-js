@@ -1,0 +1,9 @@
+req_id,text,risk,stage,source
+REQ-A1,"Seal holds, within ""limits"" | ok",high,OQ,URS-EDGE-1
+REQ-A2,Peel strength meets limit,medium,PQ,URS-EDGE-1
+REQ-A10,Flow rate in range,low,IQ,URS-EDGE-1,extra field is ignored
+
+REQ-A9,Label is legible,low,OQ,URS-EDGE-1
+REQ-B1,Unknown risk value,severe,PQ,URS-EDGE-1
+REQ-A2,Duplicate id row,low,OQ,URS-EDGE-1
+REQ-C1,Needs many samples,high,PQ

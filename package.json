@@ -1,0 +1,11 @@
+{
+  "name": "validation-kit-js",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/cli.js demo"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

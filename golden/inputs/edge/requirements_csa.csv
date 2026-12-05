@@ -1,0 +1,7 @@
+req_id,text,risk,stage,source,csa_impact,vendor_evidence
+REQ-A1,Seal holds,high,OQ,URS-EDGE-1,,
+REQ-A2,Peel strength,medium,PQ,URS-EDGE-1,high,yes
+REQ-A10,Flow rate,low,IQ,URS-EDGE-1,,yes
+REQ-A9,Label legible,low,OQ,URS-EDGE-1,,no
+REQ-C1,Many samples,high,PQ,URS-EDGE-1,not-high,
+REQ-D1,No test for this one,high,OQ,URS-EDGE-1,,

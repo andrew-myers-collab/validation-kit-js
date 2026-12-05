@@ -1,0 +1,1027 @@
+[
+ {
+  "name": "clean-check",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "clean-trace-text",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "clean-trace-json",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "clean-pack",
+  "args": [
+   "pack",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv",
+   "--out",
+   "{tmp}/pack"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "sample-check",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-check-json",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-trace-text",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-trace-json",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-trace-csv",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--out",
+   "{tmp}/trace.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-trace-md",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--out",
+   "{tmp}/trace.md"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-trace-md-json",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--out",
+   "{tmp}/trace.md",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-protocol-all",
+  "args": [
+   "protocol",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--stage",
+   "ALL",
+   "--out",
+   "{tmp}/p",
+   "--date",
+   "2026-01-31"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "sample-protocol-pq-undated",
+  "args": [
+   "protocol",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--stage",
+   "PQ",
+   "--out",
+   "{tmp}/p"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "sample-pack",
+  "args": [
+   "pack",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--out",
+   "{tmp}/pack",
+   "--date",
+   "2026-01-31"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-pack-extended",
+  "args": [
+   "pack",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--out",
+   "{tmp}/pack",
+   "--date",
+   "2026-01-31",
+   "--capability",
+   "inputs/sample/capability.json",
+   "--csa"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-verify-pack",
+  "args": [
+   "verify-pack",
+   "expected/sample-pack/tmp/pack"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "sample-capability-text",
+  "args": [
+   "capability-import",
+   "inputs/sample/capability.json",
+   "--limits",
+   "inputs/sample/limits.csv"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "sample-capability-json",
+  "args": [
+   "capability-import",
+   "inputs/sample/capability.json",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": true,
+  "exit": 0
+ },
+ {
+  "name": "sample-capability-cpkmin",
+  "args": [
+   "capability-import",
+   "inputs/sample/capability.json",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--cpk-min",
+   "1.7"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "sample-check-capability",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/sample/requirements.csv",
+   "--limits",
+   "inputs/sample/limits.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--results",
+   "inputs/sample/results.csv",
+   "--capability",
+   "inputs/sample/capability.json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-csa-text",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/sample/requirements_csa.csv",
+   "--tests",
+   "inputs/sample/tests.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-csa-json",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/sample/requirements_csa.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-csa-csv",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/sample/requirements_csa.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--out",
+   "{tmp}/csa.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-csa-md",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/sample/requirements_csa.csv",
+   "--tests",
+   "inputs/sample/tests.csv",
+   "--out",
+   "{tmp}/csa.md"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "sample-data",
+  "args": [
+   "sample-data",
+   "--out",
+   "{tmp}/data"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-95-95",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.95",
+   "--reliability",
+   "0.95"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-95-95-c1",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.95",
+   "--reliability",
+   "0.95",
+   "--failures",
+   "1"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-95-95-c2-json",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.95",
+   "--reliability",
+   "0.95",
+   "--failures",
+   "2",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-95-99",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.95",
+   "--reliability",
+   "0.99"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-90-90-c3",
+  "args": [
+   "samplesize",
+   "--confidence=0.9",
+   "--reliability=0.9",
+   "--failures=3"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-risk-high-json",
+  "args": [
+   "samplesize",
+   "--risk",
+   "high",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-risk-low",
+  "args": [
+   "samplesize",
+   "--risk",
+   "low"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-risk-table",
+  "args": [
+   "samplesize",
+   "--risk",
+   "high",
+   "--risk-table",
+   "inputs/risk-table.json"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "samplesize-too-large",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.99",
+   "--reliability",
+   "0.99999"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "samplesize-out-of-range",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "1.0",
+   "--reliability",
+   "0.9"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "samplesize-negative-failures",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.9",
+   "--reliability",
+   "0.9",
+   "--failures",
+   "-1"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "samplesize-risk-and-confidence",
+  "args": [
+   "samplesize",
+   "--risk",
+   "high",
+   "--confidence",
+   "0.9"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "samplesize-missing-reliability",
+  "args": [
+   "samplesize",
+   "--confidence",
+   "0.9"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "edge-check",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-check-json",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-trace-text",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-trace-json",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-trace-csv",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv",
+   "--out",
+   "{tmp}/trace.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-trace-md",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv",
+   "--out",
+   "{tmp}/trace.md"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-protocol-all",
+  "args": [
+   "protocol",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--stage",
+   "ALL",
+   "--out",
+   "{tmp}/p",
+   "--date",
+   "2026-02-01"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "edge-protocol-capability",
+  "args": [
+   "protocol",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--stage",
+   "OQ",
+   "--out",
+   "{tmp}/p",
+   "--capability",
+   "inputs/edge/capability.json",
+   "--cpk-min",
+   "1.5"
+  ],
+  "json_stdout": false,
+  "exit": 0
+ },
+ {
+  "name": "edge-pack",
+  "args": [
+   "pack",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv",
+   "--out",
+   "{tmp}/pack",
+   "--date",
+   "2026-02-01"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-pack-capability",
+  "args": [
+   "pack",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--results",
+   "inputs/edge/results.csv",
+   "--out",
+   "{tmp}/pack",
+   "--date",
+   "2026-02-01",
+   "--capability",
+   "inputs/edge/capability.json"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-capability-text",
+  "args": [
+   "capability-import",
+   "inputs/edge/capability.json",
+   "--limits",
+   "inputs/edge/limits.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-capability-json",
+  "args": [
+   "capability-import",
+   "inputs/edge/capability.json",
+   "--limits",
+   "inputs/edge/limits.csv",
+   "--format",
+   "json"
+  ],
+  "json_stdout": true,
+  "exit": 1
+ },
+ {
+  "name": "edge-csa-text",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/edge/requirements_csa.csv",
+   "--tests",
+   "inputs/edge/tests.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-csa-csv",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/edge/requirements_csa.csv",
+   "--tests",
+   "inputs/edge/tests.csv",
+   "--out",
+   "{tmp}/csa.csv"
+  ],
+  "json_stdout": false,
+  "exit": 1
+ },
+ {
+  "name": "edge-csa-bad-risk",
+  "args": [
+   "csa-plan",
+   "--requirements",
+   "inputs/edge/requirements.csv",
+   "--tests",
+   "inputs/edge/tests.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-missing-file",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/errors/no_such_file.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-empty-file",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/errors/empty.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-missing-column",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/errors/missing_column_requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-bad-number",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/errors/bad_number_limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-bad-date",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/errors/bad_date_results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-bad-samples",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/errors/bad_samples_tests.csv",
+   "--results",
+   "inputs/clean/results.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-bad-out-extension",
+  "args": [
+   "trace",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv",
+   "--out",
+   "{tmp}/trace.txt"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-unknown-option",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--results",
+   "inputs/clean/results.csv",
+   "--bogus"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-bad-stage",
+  "args": [
+   "protocol",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--stage",
+   "XQ",
+   "--out",
+   "{tmp}/p"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-missing-required",
+  "args": [
+   "check",
+   "--requirements",
+   "inputs/clean/requirements.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-bad-date-option",
+  "args": [
+   "protocol",
+   "--requirements",
+   "inputs/clean/requirements.csv",
+   "--limits",
+   "inputs/clean/limits.csv",
+   "--tests",
+   "inputs/clean/tests.csv",
+   "--stage",
+   "OQ",
+   "--out",
+   "{tmp}/p",
+   "--date",
+   "2026-13-45"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-capability-schema",
+  "args": [
+   "capability-import",
+   "inputs/errors/bad_schema_capability.json",
+   "--limits",
+   "inputs/clean/limits.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-capability-json",
+  "args": [
+   "capability-import",
+   "inputs/errors/bad_json_capability.json",
+   "--limits",
+   "inputs/clean/limits.csv"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-no-command",
+  "args": [],
+  "json_stdout": false,
+  "exit": 2
+ },
+ {
+  "name": "error-unknown-command",
+  "args": [
+   "frobnicate"
+  ],
+  "json_stdout": false,
+  "exit": 2
+ }
+]

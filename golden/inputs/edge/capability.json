@@ -1,0 +1,12 @@
+{
+  "schema": "vkit-capability/1",
+  "source": "synthetic",
+  "generated_on": "2026-11-10",
+  "characteristics": [
+    {"param_id": "P-A1", "n": 29, "mean": 150.0, "sigma_within": 0.5, "lsl": 148.0, "usl": 153.0, "cpk": 1.2,
+     "control_limits": {"chart": "imr", "lcl": 147.0, "center": 150.0, "ucl": 153.0},
+     "rules_fired": ["rule 1", "rule 4"]},
+    {"param_id": "P-A2", "n": 40, "mean": 14.0, "sigma_within": 0.4, "cpk": 1.7},
+    {"param_id": "P-ZZ", "n": 50, "mean": 1.0, "sigma_within": 0.1, "cpk": 2.0}
+  ]
+}

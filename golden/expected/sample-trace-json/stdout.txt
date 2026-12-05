@@ -1,0 +1,236 @@
+{
+  "findings": [
+    {
+      "id": "VK001",
+      "message": "requirement has no test",
+      "severity": "ERROR",
+      "subject": "REQ-009"
+    },
+    {
+      "id": "VK002",
+      "message": "test names unknown req_id: REQ-099",
+      "severity": "ERROR",
+      "subject": "TC-011"
+    },
+    {
+      "id": "VK003",
+      "message": "latest run R2 failed",
+      "severity": "ERROR",
+      "subject": "TC-004"
+    },
+    {
+      "id": "VK004",
+      "message": "test has no result row",
+      "severity": "WARN",
+      "subject": "TC-012"
+    },
+    {
+      "id": "VK005",
+      "message": "high risk requirement has only unscripted tests",
+      "severity": "WARN",
+      "subject": "REQ-002"
+    },
+    {
+      "id": "VK007",
+      "message": "run R1 measured 153.1 is outside 148 to 152 degC but outcome is pass",
+      "severity": "ERROR",
+      "subject": "TC-003"
+    },
+    {
+      "id": "VK008",
+      "message": "30 samples tested with 0 failures; REQ-007 (high risk) needs 299",
+      "severity": "ERROR",
+      "subject": "TC-010"
+    },
+    {
+      "id": "VK011",
+      "message": "test stage OQ differs from REQ-005 stage IQ",
+      "severity": "WARN",
+      "subject": "TC-006"
+    }
+  ],
+  "matrix": [
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "148 to 152 degC",
+      "method": "scripted",
+      "param_id": "P-01",
+      "req_id": "REQ-001",
+      "risk": "high",
+      "runs": 2,
+      "samples_tested": 6,
+      "stage": "OQ",
+      "status": "PASS",
+      "test_id": "TC-001"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "148 to 152 degC",
+      "method": "scripted",
+      "param_id": "P-01",
+      "req_id": "REQ-001",
+      "risk": "high",
+      "runs": 1,
+      "samples_tested": 3,
+      "stage": "OQ",
+      "status": "PASS",
+      "test_id": "TC-003"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "see requirement text",
+      "method": "unscripted",
+      "param_id": "",
+      "req_id": "REQ-002",
+      "risk": "high",
+      "runs": 1,
+      "samples_tested": 1,
+      "stage": "OQ",
+      "status": "PASS",
+      "test_id": "TC-002"
+    },
+    {
+      "failures": 1,
+      "last_outcome": "fail",
+      "limit": "2 to 3 bar",
+      "method": "scripted",
+      "param_id": "P-02",
+      "req_id": "REQ-003",
+      "risk": "medium",
+      "runs": 2,
+      "samples_tested": 6,
+      "stage": "OQ",
+      "status": "FAIL",
+      "test_id": "TC-004"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "1 to 2 s",
+      "method": "scripted",
+      "param_id": "P-03",
+      "req_id": "REQ-004",
+      "risk": "medium",
+      "runs": 2,
+      "samples_tested": 6,
+      "stage": "OQ",
+      "status": "PASS",
+      "test_id": "TC-005"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "see requirement text",
+      "method": "scripted",
+      "param_id": "P-08",
+      "req_id": "REQ-005",
+      "risk": "low",
+      "runs": 1,
+      "samples_tested": 1,
+      "stage": "IQ",
+      "status": "PASS",
+      "test_id": "TC-006"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "207 to 253 V",
+      "method": "scripted",
+      "param_id": "P-04",
+      "req_id": "REQ-006",
+      "risk": "low",
+      "runs": 1,
+      "samples_tested": 1,
+      "stage": "IQ",
+      "status": "PASS",
+      "test_id": "TC-007"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": ">= 12 N/15mm",
+      "method": "scripted",
+      "param_id": "P-05",
+      "req_id": "REQ-007",
+      "risk": "high",
+      "runs": 2,
+      "samples_tested": 300,
+      "stage": "PQ",
+      "status": "PASS",
+      "test_id": "TC-008"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": ">= 12 N/15mm",
+      "method": "scripted",
+      "param_id": "P-05",
+      "req_id": "REQ-007",
+      "risk": "high",
+      "runs": 1,
+      "samples_tested": 30,
+      "stage": "PQ",
+      "status": "PASS",
+      "test_id": "TC-010"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "<= 0.5 %",
+      "method": "scripted",
+      "param_id": "P-06",
+      "req_id": "REQ-008",
+      "risk": "medium",
+      "runs": 2,
+      "samples_tested": 59,
+      "stage": "PQ",
+      "status": "PASS",
+      "test_id": "TC-009"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "",
+      "limit": "",
+      "method": "",
+      "param_id": "",
+      "req_id": "REQ-009",
+      "risk": "medium",
+      "runs": 0,
+      "samples_tested": 0,
+      "stage": "OQ",
+      "status": "NO TEST",
+      "test_id": ""
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "207 to 253 V",
+      "method": "scripted",
+      "param_id": "P-04",
+      "req_id": "REQ-010",
+      "risk": "low",
+      "runs": 1,
+      "samples_tested": 1,
+      "stage": "IQ",
+      "status": "PASS",
+      "test_id": "TC-007"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "",
+      "limit": "<= 365 days",
+      "method": "scripted",
+      "param_id": "P-07",
+      "req_id": "REQ-010",
+      "risk": "low",
+      "runs": 0,
+      "samples_tested": 0,
+      "stage": "IQ",
+      "status": "NOT RUN",
+      "test_id": "TC-012"
+    }
+  ]
+}

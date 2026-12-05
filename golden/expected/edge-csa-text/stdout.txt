@@ -1,0 +1,7 @@
+req_id   risk    csa_impact  approach          record_level                                                       tests        scripted_tests  gap
+REQ-A1   high    high        scripted          steps, expected result, actual result, pass or fail, tester, date  TC-A1;TC-A8  TC-A1;TC-A8     OK
+REQ-A2   medium  high        scripted          steps, expected result, actual result, pass or fail, tester, date  TC-A2        TC-A2           OK
+REQ-A9   low     not-high    unscripted        what was tested, issues found, conclusion, tester, date            TC-A3;TC-A4  TC-A3           OK
+REQ-A10  low     not-high    vendor-record     assessment of the vendor record, reference, conclusion             TC-A3        TC-A3           OK
+REQ-C1   high    not-high    limited-scripted  objective evidence and a pass or fail statement                    TC-A6;TC-A7  TC-A6           JUSTIFY
+REQ-D1   high    high        scripted          steps, expected result, actual result, pass or fail, tester, date                               NO_TEST;UNDER_TESTED

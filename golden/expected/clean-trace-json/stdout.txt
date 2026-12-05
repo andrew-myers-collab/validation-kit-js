@@ -1,0 +1,33 @@
+{
+  "findings": [],
+  "matrix": [
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": "148 to 152 degC",
+      "method": "scripted",
+      "param_id": "P-01",
+      "req_id": "REQ-001",
+      "risk": "high",
+      "runs": 1,
+      "samples_tested": 3,
+      "stage": "OQ",
+      "status": "PASS",
+      "test_id": "TC-001"
+    },
+    {
+      "failures": 0,
+      "last_outcome": "pass",
+      "limit": ">= 12 N",
+      "method": "scripted",
+      "param_id": "P-02",
+      "req_id": "REQ-002",
+      "risk": "medium",
+      "runs": 1,
+      "samples_tested": 59,
+      "stage": "PQ",
+      "status": "PASS",
+      "test_id": "TC-002"
+    }
+  ]
+}

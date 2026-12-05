@@ -1,0 +1,81 @@
+{
+  "characteristics": [
+    {
+      "control_limits": {
+        "center": 150.0,
+        "chart": "imr",
+        "lcl": 147.0,
+        "ucl": 153.0
+      },
+      "cpk": 1.2,
+      "lsl": 148.0,
+      "mean": 150.0,
+      "n": 29,
+      "param_id": "P-A1",
+      "rules_fired": [
+        "rule 1",
+        "rule 4"
+      ],
+      "sigma_within": 0.5,
+      "usl": 153.0
+    },
+    {
+      "cpk": 1.7,
+      "mean": 14.0,
+      "n": 40,
+      "param_id": "P-A2",
+      "sigma_within": 0.4
+    },
+    {
+      "cpk": 2.0,
+      "mean": 1.0,
+      "n": 50,
+      "param_id": "P-ZZ",
+      "sigma_within": 0.1
+    }
+  ],
+  "findings": [
+    {
+      "id": "VK012",
+      "message": "capability file names a param_id that is not in limits.csv",
+      "severity": "ERROR",
+      "subject": "P-ZZ"
+    },
+    {
+      "id": "VK013",
+      "message": "cpk 1.2 is below the minimum 1.33",
+      "severity": "WARN",
+      "subject": "P-A1"
+    },
+    {
+      "id": "VK014",
+      "message": "control limits lie outside the spec limits",
+      "severity": "WARN",
+      "subject": "P-A1"
+    },
+    {
+      "id": "VK015",
+      "message": "n = 29 is below 30",
+      "severity": "WARN",
+      "subject": "P-A1"
+    },
+    {
+      "id": "VK016",
+      "message": "usl 153 in the capability file differs from limits.csv upper 152",
+      "severity": "ERROR",
+      "subject": "P-A1"
+    },
+    {
+      "id": "VK017",
+      "message": "control chart rules fired: rule 1, rule 4",
+      "severity": "WARN",
+      "subject": "P-A1"
+    },
+    {
+      "id": "VK018",
+      "message": "reported cpk 1.2 differs from calculated 1.333",
+      "severity": "WARN",
+      "subject": "P-A1"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+param_id  n   mean   sigma_within  cpk
+P-01      60  150.1  0.4           1.583
+P-02      25  2.7    0.12          0.833
+P-03      45  1.5    0.1           1.667
+
+VK013 WARN P-02  cpk 0.833 is below the minimum 1.33
+VK014 WARN P-02  control limits lie outside the spec limits
+VK015 WARN P-02  n = 25 is below 30
+VK017 WARN P-02  control chart rules fired: rule 1

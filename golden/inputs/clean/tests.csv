@@ -1,0 +1,3 @@
+test_id,req_ids,stage,method,param_id,samples_planned,steps
+TC-001,REQ-001,OQ,scripted,P-01,3,Set 150|Record
+TC-002,REQ-002,PQ,scripted,P-02,59,Run lot|Peel test

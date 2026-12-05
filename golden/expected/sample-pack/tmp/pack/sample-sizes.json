@@ -1,0 +1,20 @@
+{
+  "high": {
+    "confidence": 0.95,
+    "failures": 0,
+    "n": 299,
+    "reliability": 0.99
+  },
+  "low": {
+    "confidence": 0.9,
+    "failures": 0,
+    "n": 22,
+    "reliability": 0.9
+  },
+  "medium": {
+    "confidence": 0.95,
+    "failures": 0,
+    "n": 59,
+    "reliability": 0.95
+  }
+}
