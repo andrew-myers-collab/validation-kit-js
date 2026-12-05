@@ -1,5 +1,7 @@
 # validation-kit-js
 
+[![ci](https://github.com/andrew-myers-collab/validation-kit-js/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/validation-kit-js/actions/workflows/ci.yml)
+
 Equipment and software validation uses many manual files that drift out of step: requirements, limits, protocols, results, and a trace matrix. When one file changes, the others often do not. `validation-kit-js` reads plain CSV files and makes IQ/OQ/PQ protocol drafts, a trace matrix, success-run sample sizes, a list of trace gaps with finding IDs, and a hashed evidence pack for review. It is a JavaScript (Node.js) port of the Python tool `validation-kit`, with the same commands, rule IDs, rounding, and exit codes, so that a reader can compare the two implementations. It has no npm dependency.
 
 > This tool does not make a process validated or compliant. It checks file consistency and calculates numbers. A qualified person must review all output.
